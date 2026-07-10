@@ -2,9 +2,7 @@
 import { useState } from 'react';
 
 /**
- * Home page: lets the user pick a file, then explicitly click
- * "Process File" to upload and analyze it. Metadata result is
- * displayed once the API responds.
+ * Home page: allows a user to upload a file and then processes it. The result is data about the file.
  */
 export default function UploadPage() {
   const [file, setFile] = useState(null);
