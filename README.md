@@ -235,3 +235,4 @@ visualization instead of a table.
 This project was built as a coding assignment and is provided as-is for
 educational purposes.
 "# insight-dashboard-2" 
+"# insight-dashboard" 
